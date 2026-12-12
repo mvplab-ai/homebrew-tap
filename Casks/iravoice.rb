@@ -1,6 +1,6 @@
 cask "iravoice" do
-  version "1.3.4"
-  sha256 "6bcda23c483af939d3b80feeeaf7d229129b5fcb5e329ecc0be32a67ff209491"
+  version "1.4.0"
+  sha256 "3453b5112b2f650512d936abc2d9ccd4b693a1dbe264926e0defe763155a4aff"
 
   url "https://api.iravoice.com/v1/files/desktop/#{version}/IraVoice-#{version}-mac-arm64.dmg"
   name "IraVoice"
